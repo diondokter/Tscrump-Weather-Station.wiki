@@ -15,7 +15,7 @@ For contact: Diondokter@gmail.com
 **Ali Ammar**, Ali made sure that the team had access to the correct libraries for the required components, and now mostly focusses on getting the LoRa to work with the database. For contact: Alialrawiu@gmail.com
 
 
-**Tycho Kamphuis**, Tycho has set up the website [Tscrump.tk](tscrump.tk), and makes sure that it works properly, with the database being able to be read properly, the graphs being showed correctly and that it is mobile-friendly. For contact: Tycho.k@hotmail.nl
+**Tycho Kamphuis**, Tycho has set up the website <http://tscrump.tk/>, and makes sure that it works properly, with the database being able to be read properly, the graphs being showed correctly and that it is mobile-friendly. For contact: Tycho.k@hotmail.nl
 
 
 **Emre Elmas**, Emre focusses on getting the hardware components to work, putting them on a pcb, and programming the Arduino Code. For contact: elmas.emre@gmail.com
