@@ -10,6 +10,32 @@ In order to get the desired data, different components and sensors are needed. B
 The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). 
 
 For programming the sensor, the team has made use of [this library](https://github.com/diondokter/Tscrump-Weather-Station/tree/master/Arduino/libraries/BMP180/BMP180_Breakout_Arduino_Library-master), which allows the use of the following functions:
-* 
+* startTemperature() (for starting the measurement)
+* getTemperature()   (for reading the measured value, in degrees C)
+* startPressure()    (for starting the measurement)
+* getPressure()      (for reading the measured value, in hPa)
 
- 
+
+
+**DHT11**,
+
+![](http://www.nodo-domotica.nl/images/b/b4/DHT11_Pins.png)
+
+The DHT11 can be used both for measuring temperature and for measuring humidity. In order to connect the chip, attach _Vcc_ to 5V, _GND_ to GND, and _DATA_ to the desired digital pin on the arduino. _NC_ does not need to be connected.
+
+[This library](https://github.com/diondokter/Tscrump-Weather-Station/tree/master/Arduino/libraries/DHT-sensor-library) was used by the team in order to work with the sensor. The library allows the use of the following methods:
+* pin.readHumidity() (returns a float value as a percentage)
+* pin.readTemperature() (returns a float value in degrees C)
+* pin.readTemperature(true) (returns a float value in degrees F)
+* pin.computeHeatIndex(f, h) (computes the float heat index in Fahrenheit (with f = temperature in F, and h = humidity))
+* pin.computeHeatIndex(t, h, false) (computes the float heat index in Celcius (with t = temperature in C, and h = humidity))
+
+
+
+**RN2483**,
+
+![](http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png)
+
+The RN2483 is the microchip used for LoRa communication.
+
+[Placeholder]
