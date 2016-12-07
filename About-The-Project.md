@@ -1,5 +1,3 @@
-[The following is a placeholder and can/will be improved eventually]
-
 The 'Scrump Weather Station' project is a combined effort of seven Saxion students in order to create a weather station, which is the task given by the school as this year's first project. 
 The task is to create a weather station which is at least capable of: 
 * Measuring the temperature
