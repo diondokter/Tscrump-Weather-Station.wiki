@@ -24,4 +24,4 @@ For contact: Diondokter@gmail.com
 **Marco Meijer**, was working on a way to measure the amount of rain that has fallen, in order to add that data to the station's database. For contact: Marcoxmeijer@gmail.com
 
 
-**Kevin Schelfer**, made this wiki. For contact: k.schelfer@hotmail.com
+**Kevin Schelfer**, made this wiki. Also is head of the trello group which is used for our scrum sessions. For contact: k.schelfer@hotmail.com
