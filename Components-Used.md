@@ -52,4 +52,4 @@ The team will use either the [official](https://github.com/diondokter/Tscrump-We
 
 [Placeholder I guess?]
 
-The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump team uses. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
+The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump team uses. The team has opted to use an Arduino Zero instad of an Uno, since it has an integrated USB, and because it has more serial connections. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
