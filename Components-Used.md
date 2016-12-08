@@ -51,4 +51,5 @@ The team will use either the [official](https://github.com/diondokter/Tscrump-We
 <a href="url"><img src="http://www.jarzebski.pl/media/zoom/publish/2014/06/samd21g.png" height="400" width="600" ></a>
 
 [Placeholder I guess?]
+
 The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump team uses. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
