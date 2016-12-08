@@ -13,3 +13,12 @@ For making a basis configuration file for our database we used the Mysql Workben
 ### Notepad++
 
 The editing of the site was done by Tycho who used Notepad++ to edit all the html,css and php code.
+
+### Arduino
+
+For programming the arduino code and making sure all the measurements will be handled properly and be sent to the database, Emre will use the Arduino programmer.
+
+### Trello
+
+A site used by the team for giving everyone a clear overview of the work that needs to be done, and by who it needs to be done.
+
