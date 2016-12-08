@@ -2,9 +2,10 @@
 
 In order to get the desired data, different components and sensors are needed. Below will be a list of the most important components used, together with a short description of what they do and how they work.
 
-**BMP180**,
+### BMP180,
 
-![](https://camo.githubusercontent.com/a4e3d768b5d6054bc2d5a821c17420fa9f839ccf/68747470733a2f2f646c6e6d6839697036763275632e636c6f756466726f6e742e6e65742f696d616765732f70726f64756374732f312f312f382f322f342f31313832342d30312e6a7067)
+<a href="url"><img src="https://camo.githubusercontent.com/a4e3d768b5d6054bc2d5a821c17420fa9f839ccf/68747470733a2f2f646c6e6d6839697036763275632e636c6f756466726f6e742e6e65742f696d616765732f70726f64756374732f312f312f382f322f342f31313832342d30312e6a7067"  height="500" width="500" ></a>
+
 
 
 The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). 
@@ -17,9 +18,10 @@ For programming the sensor, the team has made use of [this library](https://gith
 
 
 
-**DHT11**,
+### DHT11,
 
-![](http://www.nodo-domotica.nl/images/b/b4/DHT11_Pins.png)
+
+<a href="url"><img src="http://www.nodo-domotica.nl/images/b/b4/DHT11_Pins.png" height="350" width="500" ></a>
 
 The DHT11 can be used both for measuring temperature and for measuring humidity. In order to connect the chip, attach _Vcc_ to 5V, _GND_ to GND, and _DATA_ to the desired digital pin on the arduino. _NC_ does not need to be connected.
 
@@ -32,12 +34,18 @@ The DHT11 can be used both for measuring temperature and for measuring humidity.
 
 
 
-**RN2483**,
+### RN2483,
 
-![](http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png)
+<a href="url"><img src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="400" width="400" ></a>
+
 
 The RN2483 is the microchip used for LoRa communication. To connect the chip, the following pins need to be connected (RN2483/Arduino UNO): _Uart TX_ to pin 1 (TX), _Uart RX_ to pin 0 (RX), _Reset_ to pin 12 (or Reset?), _Vcc_ to 3.3V and _Gnd_ to GND.
 
 The team will use either the [official](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/arduino-device-lib-master-OFFICIAL) or the [community](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/RN2483-Arduino-Library-master-COMMUNITY) library.
 
 [Placeholder]
+
+
+### ATSAMD21G18,
+
+<a href="url"><img src="http://www.jarzebski.pl/media/zoom/publish/2014/06/samd21g.png" height="400" width="600" ></a>
