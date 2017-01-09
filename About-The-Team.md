@@ -1,4 +1,3 @@
-[The following is a placeholder and can/will be improved eventually]
 
 The Tscrump-team constists of seven members, each focussing on a distinct part of the weather station project.
 All team members are students from Saxion, each following the course Applied Computer Science and all are in the class ETI2A.
