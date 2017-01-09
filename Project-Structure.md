@@ -24,3 +24,34 @@ For storing the measured data, a SQL Database has been created. The database is 
 A website has been made for users to easily access and read the measured data. It features graphs showing the data, and links to the group’s documentation and wiki. The website also resides on the server (apache?). It was created by Tycho and written in notepad++. The graphs were created using PHP, which allows the graphs to be updated. 
 
 ### Xamarin App
+#### Setup
+The app is made with the Xamarin framework. That framework makes it easy to create apps in C# for all major platforms like iOS, Android and Windows. The true power of Xamarin is the ability to share almost all code between the platforms, especially while using Xamarin Forms, which is crossplatform User Interface api.
+
+The Xamarin framework is very reminiscent of the WPF and UWP framework.
+The UI is written in XAML and the code in C#.
+
+The app is built with Xamarin 4.2.1.73 and Xamarin Forms 2.3.3.168.
+The used IDE is Visual Studio 2015 Community Edition.
+
+The android app does not work with every version.
+It has been tested with Android 4.1, which did not work and Android 5.1.1, which did work.
+
+The windows app has been tested on mobile and desktop on the Anniversary Update where both worked.
+
+The app does not support iOS devices because the team did not have the equipment (Mac and iPhone) to test it, and certainly not $300 for a proper developer account.
+#### Code Structure
+When the app starts, it loads the App class. In there the device culture gets polled and the MainPage gets loaded.
+
+On the MainPage is a simple Page which just shows the app title, the logo and some buttons. The MainPage class is only responsible for handling the button input and thus opening some webpages and navigating to other App pages.
+
+The chartpage is more complicated.
+The main feature of this page is Syncfusion's ChartView. Syncfusion for Xamarin Forms is a collection of custom controls that aren't found in Xamarin by default. This makes displaying some things easier, like the chart.
+Furthermore there are some visibility toggles for the different lines, date range selection and a button to an options page.
+Whenever one of the dates, toggles or updatebutton has been changed/invoked, it will call a method that will update the chart with new data.
+
+In ChartOptionsPage you can change the way the data is displayed in the chart. For every dataseries you can change the color, visibility and linetype.
+When the page is left, the options will be applied.
+
+To get the data from the MySQL server, there's a DatabaseManager class.
+There you can get a singleton IDatabaseManager interface. This is an interface because the implementation is slightly different on Android than on Windows. The singleton and platform selection is managed by Xamarin with it's DependencyService.
+With the interface you can send SQL queries and receive the returned data.
