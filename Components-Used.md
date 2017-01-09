@@ -8,7 +8,8 @@ In order to get the desired data, different components and sensors are needed. B
 
 
 
-The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). 
+The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). The BMP180 is designed to be connected directly to a microcontroller of a mobile device via the I2C
+bus.
 
 For programming the sensor, the team has made use of [this library](https://github.com/diondokter/Tscrump-Weather-Station/tree/master/Arduino/libraries/BMP180/BMP180_Breakout_Arduino_Library-master), which allows the use of the following functions:
 * startTemperature() (for starting the measurement)
