@@ -10,7 +10,7 @@ In order to obtain the data measurements that will be used by the weather statio
 
 # Back-End
 ### SQL Database
-For storing the measured data, a SQL Database has been created. The database is created using the SQL Workbench It resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity and brightness values measured by the sensors, and uses the timestamp as a primary key to be able to distinguish between the different measurements.
+For storing the measured data, a SQL Database has been created. The database is created using the SQL Workbench. It resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity and brightness values measured by the sensors, and uses the timestamp as a primary key to be able to distinguish between the different measurements.
 
 ### Java App
 
