@@ -8,8 +8,18 @@ In order to get the desired data, different components and sensors are needed. B
 
 
 
-The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). The BMP180 is designed to be connected directly to a microcontroller of a mobile device via the I2C
-bus.
+The BMP180 is a sensor used for measuring both the temperature and the air pressure. In order to use this chip, one needs to connect _SDA_ to (Arduino Uno) analog pin A4, _SCL_ to analog pin A5, _GND_ to GND and _VDD_ to 3.3V (Not 5V, otherwise you'll risk damaging the chip). The BMP180 is designed to be connected directly to a microcontroller of a mobile device via the I2C bus.
+
+The I2C bus was designed by Philips in the early ’80s to allow easy communication between components which reside on the same circuit board. The name I2C translates into “Inter IC”. Sometimes the bus is called IIC or I²C bus.
+I2C is not only used on single boards but also to connect components which are linked via cable. Simplicity and flexibility are key characteristics that make this bus attractive to many applications.
+
+Most significant features include:
+
+* Only two bus lines are required
+* No strict baud rate requirements like for instance with RS232, the master generates a bus clock
+* Simple master/slave relationships exist between all components
+* Each device connected to the bus is software-addressable by a unique address
+* I2C is a true multi-master bus providing arbitration and collision detection
 
 For programming the sensor, the team has made use of [this library](https://github.com/diondokter/Tscrump-Weather-Station/tree/master/Arduino/libraries/BMP180/BMP180_Breakout_Arduino_Library-master), which allows the use of the following functions:
 * startTemperature() (for starting the measurement)
