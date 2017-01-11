@@ -8,7 +8,7 @@ constraints in mind. We will be building our own rainmeter, as it has proven to 
 difficult to buy one, and the few models that are for sale tend to cost several hundreds of
 euros.
 #The mechanics
-![](https://www.weathershack.com/images/tipping-bucket-rain-gauge.gif)
+![ddf](https://www.weathershack.com/images/tipping-bucket-rain-gauge.gif)
 Rainwater enters a funnel, which moves it to a “double bucket”. When one bucket becomes
 too heavy with rain water, it tips to the other side. This causes a magnet to move past a reed
 switch and create a closed circuit. This allows us to detect when the the bucket tips, from
