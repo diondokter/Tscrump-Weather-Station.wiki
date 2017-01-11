@@ -1,7 +1,7 @@
 ![](https://github.com/diondokter/Tscrump-Weather-Station/blob/UltraZethos-patch-1/Website/projectstructure.PNG)
 # Hardware
 ### Sensors
-In order to obtain the data measurements that will be used by the weather station, different sensors are used. For temperature and air pressure, the BPM180 will be used, and for humidity and (also) temperature, the DHT11 will be used. For a more detailed overview of the sensors, click [here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used). For configuring the sensors and for reading the measurement data, the code for the sensors will be written in the Arduino Programmer.  
+In order to obtain the data measurements that will be used by the weather station, different sensors are used. For temperature and air pressure, the BPM180 will be used, and for humidity and (also) temperature, the DHT11 will be used. For a more detailed overview of the sensors, click [here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used). For configuring the sensors and for reading the measurement data, the code for the sensors will be written in the Arduino Programmer. 
 
 
 # Connection
@@ -9,14 +9,15 @@ In order to obtain the data measurements that will be used by the weather statio
 
 
 # Back-End
+During the project the server was reachable by remote desktop control. So if something needed to be changed it was possible no matter if we had access to the physical server.
 ### SQL Database
-For storing the measured data, a SQL Database has been created. The database is created using the SQL Workbench. It resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity and brightness values measured by the sensors, and uses the timestamp as a primary key to be able to distinguish between the different measurements.
+For storing the measured data, a SQL Database has been created on a linux server. The database is created using a predifined SQL-File wich then was excuted in the command line editor from mySQL. The database itself resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity, rainfall and brightness values measured by the sensors, and uses the timestamp as a primary key to be able to distinguish between the different measurements. All the users that need access to the database have all an own mySQL account whith all the rights they need for their jobs, so that if somebody got access to the accounts they cannot create a new user that has root access to the mysql server.
 
 ### Java App
-
+The Java program runs on the server aswell, This program ensures that all the data from the LoRa will be inserted in the database so it is possible for the app and the site to access it.
 
 ### Apache
-
+Apache was used for showing the website online. How this is done is as follows: First we created a git repository, then this repository was linked by a virtual map into the apache "www" folder so it could be shown online. And for the continous deployment we have made a scheduler that checks if the github-website folder has been updated and if so it pulls the new website design from git.
 
 
 # Front-End
