@@ -88,6 +88,7 @@ as the reed switch won’t open again immediately after closing the circuit. If 
 accounted for, this can cause the Arduino to read the same signal several times, and count
 each time as a separate signal.
 ![](https://www.arduino.cc/en/uploads/Tutorial/button_sch.png)
+
 The switch will be attached to +5v, a 10k resistor, and the GND pin. A wire is placed
 between the switch and the resistor, which acts as the input so the Arduino can detect
 whether the switch is open or closed.
