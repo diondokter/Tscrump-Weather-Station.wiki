@@ -10,7 +10,7 @@ Long Range Wide Area Network is a specification for a telecommunication network 
 In this project a LoRa chip is used with an arduino to send the weather data to the TTN LoRa gateway.
 
 # Back-End
-The back end runs on Ubuntu server 16.04 LTS. During the installation LAMP was installed which stands for Linux, Apache, MySQL, PHP and alternatives. The versions that came with it were: php7.0.8, mysql 14.14 and apache 2.4.18.
+The back end runs on a Ubuntu server 16.04 LTS. During the installation LAMP was installed which stands for Linux, Apache, MySQL, PHP and alternatives. The versions that we are using are: php7.0.8, mysql 14.14 and apache 2.4.18.
 ### SQL Database
 For storing the measured data, a SQL Database has been created on a linux server. The database is created using a predefined SQL-File which then was executed in the command line editor from mySQL. The database itself resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity, rainfall and brightness values measured by the sensors, and uses the time-stamp as a primary key to be able to distinguish between the different measurements. All users that need access to the database have an own mySQL account with only the rights they need for their own jobs, so that if somebody got access to the accounts they cannot create a new user that has root access to the mysql server.
 
