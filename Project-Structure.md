@@ -6,7 +6,8 @@ In order to obtain the data measurements that will be used by the weather statio
 
 # Connection
 ### LoRa
-
+Long Range Wide Area Network is a specification for a telecommunication network suitable for long-distance communication with low power.
+In this project a LoRa chip is used with an arduino to send the weather data to the TTN LoRa gateway.
 
 # Back-End
 During the project the server was reachable by remote desktop control. So if something needed to be changed it was possible no matter if we had access to the physical server.
