@@ -16,6 +16,14 @@ For storing the measured data, a SQL Database has been created on a linux server
 ### Java App
 The Java program runs on the server aswell, This program ensures that all the data from the LoRa will be inserted in the database so it is possible for the app and the site to access it.
 
+The thing network uses Mqtt (MQ Telemetry Transport) to broadcast lora data. To receive the data, a software is written using Paho MQTT library and java programming language. The software uses MVC design pattern and consist of five classes: 
+1- Main class: start the GUI. 
+2- PahoMqttClient class: this class has all the methods needed to make connection with the TTN mqtt broker. It's also has the code needed to publish a topic or subscribe to a topic. PahoMqttClient has two constructor. The first constructor allows the user to connect to any MQTT broker. The second constructor is made specifically to connect to the Thing Network broker 
+3- DBmanager class: This class allowed the software to make connection with MySQL database. 
+4- TscrumpDAO class: Is used to save the data received from TTN MQTT broker to MySQL database. 
+5- Controller class: this class is used to make connection between the model and the view. 
+ 
+
 ### Apache
 Apache was used for showing the website online. How this is done is as follows: First we created a git repository, then this repository was linked by a virtual map into the apache "www" folder so it could be shown online. And for the continous deployment we have made a scheduler that checks if the github-website folder has been updated and if so it pulls the new website design from git.
 
