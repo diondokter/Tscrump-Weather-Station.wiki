@@ -31,7 +31,7 @@ Apache was used for showing the website online. How this is done is as follows: 
 
 # Front-End
 ### Website
-A website has been made for users to easily access and read the measured data. It features graphs showing the data, and links to the group’s documentation and wiki. The website also resides on the server (apache?). It was created by Tycho and written in notepad++. The graphs were created using PHP, which allows the graphs to be updated. 
+A website has been made for users to easily access and read the measured data. It features graphs showing the data, and links to the group’s documentation and wiki. The website also resides on the local server. It was created by Tycho and has been written in HTML, the IDE used was Notepad++. The graphs are written in PHP, using the framework JpGraph. The graphs are are shown as an image and are constantly updated with the new data from the the database. JavaScript is used to set the left/right buttons on the graphs image.
 
 ### Xamarin App
 #### Setup
