@@ -10,12 +10,12 @@ Long Range Wide Area Network is a specification for a telecommunication network 
 In this project a LoRa chip is used with an arduino to send the weather data to the TTN LoRa gateway.
 
 # Back-End
-During the project the server was reachable by remote desktop control. So if something needed to be changed it was possible no matter if we had access to the physical server.
+The back end runs on Ubuntu server 16.04 LTS. During the installation LAMP was installed which stands for Linux, Apache, MySQL, PHP and alternatives. The versions that came with it were: php7.0.8, mysql 14.14 and apache 2.4.18.
 ### SQL Database
 For storing the measured data, a SQL Database has been created on a linux server. The database is created using a predefined SQL-File which then was executed in the command line editor from mySQL. The database itself resides on a server provided by Tom, so that it is online and accessible at all times. The database stores the time and date, the temperature, air pressure, humidity, rainfall and brightness values measured by the sensors, and uses the time-stamp as a primary key to be able to distinguish between the different measurements. All users that need access to the database have an own mySQL account with only the rights they need for their own jobs, so that if somebody got access to the accounts they cannot create a new user that has root access to the mysql server.
 
 ### Java App
-The Java program runs on the server as well, This program ensures that all the data from the LoRa will be inserted in the database so that it is possible for the app and the site to access it.
+The Java program runs on the server as well it is build on JDK8u112, This program ensures that all the data from the LoRa will be inserted in the database so that it is possible for the app and the site to access it.
 
 The thing network uses Mqtt (MQ Telemetry Transport) to broadcast lora data. To receive the data, the program is written using Paho, the MQTT library and the java programming language. The program uses MVC design pattern and consist of five classes: 
 1- Main class: to start the GUI. 
@@ -26,7 +26,7 @@ The thing network uses Mqtt (MQ Telemetry Transport) to broadcast lora data. To 
  
 
 ### Apache
-Apache was used for showing the website online. How this is done is as follows: First we created a git repository, then this repository was linked by a virtual map into the apache "www" folder so it could be shown online. And for the continuous deployment we have made a scheduler that checks if the github-website folder has been updated and if so it pulls the new website design from git.
+Apache is used as a back-end web server for the website. This is done is as follows: First we created a git local repository on the local system, then this repository was linked by a virtual map into the apache "www" folder so it could be shown online. And for the continuous deployment we have made a scheduler with crontab that checks if the github-website folder has been updated and if so it pulls the new website design from git.
 
 
 # Front-End
