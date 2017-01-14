@@ -1,4 +1,4 @@
-# software tool chain
+# Software Tool Chain
 
 
 ### Visual Studio:
@@ -10,29 +10,34 @@ Visual Studio supports different programming languages and allows the code edito
 
 In this project **Visual Studio** is used to program the Windows application as well as the android app, for more information [click here.](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#xamarin-app)
 
-### Intellij
+### Intellij IDEA
 IntelliJ IDEA is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains (formerly known as IntelliJ), and is available as an Apache 2 Licensed community edition, and in a proprietary commercial edition. Both can be used for commercial development.
 
-Features[edit]
+Features
 Version 12.1 includes support for Java 8, UI designer for Android development, Play 2.0 and Scala.
 
-Coding assistance[edit]
-The IDE provides certain features[11] like code completion by analyzing the context, code navigation where one can jump to a class or declaration in the code directly, code refactoring and providing options to fix inconsistencies via suggestions.
+Coding assistance
+The IDE provides certain features like code completion by analyzing the context, code navigation where one can jump to a class or declaration in the code directly, code refactoring and providing options to fix inconsistencies via suggestions.
 
 Built in tools and integration
-The IDE provides[11] for integration with build/packaging tools like grunt, bower, gradle, and SBT. It supports version control systems like GIT, Mercurial, Perforce, and SVN. Databases like Microsoft SQL Server, ORACLE, PostgreSQL, and MySQL can be accessed directly from the IDE.
+The IDE provides for integration with build/packaging tools like grunt, bower, gradle, and SBT. It supports version control systems like GIT, Mercurial, Perforce, and SVN. Databases like Microsoft SQL Server, ORACLE, PostgreSQL, and MySQL can be accessed directly from the IDE.
 
 Plugin ecosystem
 IntelliJ supports plugins through which one can add additional functionality to the IDE. One can download and install plugins either from IntelliJ's plugin repository website or through IDE's inbuilt plugin search and install feature. Currently IntelliJ IDEA Community edition has 1495 plugins available, where as the Ultimate edition has 1626 plugins available.
 
-Supported languages
-The Community and Ultimate editions differ in their support for working with different programming languages as per the below table.
+During this Project Intellij IDEA was used to program the back-end software in java. For more information on that you can [click here.](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app)
 
-## Notepad++
+### Notepad++
+Notepad++ is a text editor and source code editor. During the project Notepad++ was used to program the website, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#website) for more information.
 
 ## Arduino Programmer
 
-## Github
+### Github
+GitHub is a web-based Git repository hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
+GitHub offers both plans for private repositories, and free repositories on the same account which are commonly used to host open-source software projects. As of April 2016, GitHub reports having more than 14 million users and more than 35 million repositories, making it the largest host of source code in the world.
+
+During this project github was used to manage the code used in this project as well as making this Wiki.
+
 
 ## Trello
 Trello is used by the team as a scrum board. Trello was chosen as it gives a clear overview, allowing the users to easily create tasks, categories (to-do, to validate, finished, etc). Users can also easily move tasks between categories, making it a useful tool for scrum.
