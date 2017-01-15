@@ -30,7 +30,8 @@ During this Project Intellij IDEA was used to program the back-end software in j
 ### Notepad++
 Notepad++ is a text editor and source code editor. During the project Notepad++ was used to program the website, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#website) for more information.
 
-## Arduino Programmer
+### Arduino IDE
+The Arduino Integrated Development Environment - or Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino and Genuino hardware to upload programs and communicate with them.
 
 ### Github
 GitHub is a web-based Git repository hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
