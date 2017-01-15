@@ -42,4 +42,8 @@ During this project github was used to manage the code used in this project as w
 
 
 ## Trello
-Trello is used by the team as a scrum board. Trello was chosen as it gives a clear overview, allowing the users to easily create tasks, categories (to-do, to validate, finished, etc). Users can also easily move tasks between categories, making it a useful tool for scrum.
+Trello is a web-based project management application originally made by Fog Creek Software in 2011. Trello has a variety of work and personal uses including real estate management, software project management, school bulletin boards, lesson planning, and law office case management.
+ 
+Projects are represented by boards, which contain lists (corresponding to task lists). Lists contain cards (corresponding to tasks). Cards are supposed to progress from one list to the next (via drag-and-drop), for instance mirroring the flow of a feature from idea to implementation. Users can be assigned to cards. Users and boards can be grouped into organizations.
+
+Trello is used by the team as their scrum board, since it easily allows users to see what tasks need to be done, who needs to do them, and it allows users to easily move cards to another list, once their task is finished.
