@@ -1,7 +1,7 @@
 ![](https://github.com/diondokter/Tscrump-Weather-Station/blob/UltraZethos-patch-1/Website/projectstructure.PNG)
 # Hardware
 ### Sensors
-In order to obtain the data measurements that will be used by the weather station, different sensors are used. For temperature and air pressure, the BPM180 will be used, and for humidity and (also) temperature, the DHT11 will be used. For a more detailed overview of the sensors, click [here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used). For configuring the sensors and for reading the measurement data, the code for the sensors will be written in the Arduino Programmer. 
+In order to obtain the data measurements that will be used by the weather station, different sensors are used. For temperature and air pressure, the BPM180 will be used, and for humidity and (also) temperature, the DHT11 will be used. For a more detailed overview of the sensors, click [here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used). For configuring the sensors and for reading the measurement data, the code for the sensors will be written in the Arduino IDE. 
 
 
 # Connection
