@@ -71,6 +71,23 @@ The team assumes that all code imported from other projects or templates are alr
 
 For the connection to the database their was chosen for a singleton. this because of there only needed to be one connection.
 
+### Model–view–controller (MVC) 
 Model–view–controller (MVC) is a **software design pattern** for implementing user interfaces on computers. It divides a given software application into three interconnected parts, so as to separate internal representations of information from the ways that information is presented to or accepted from the user.
+
+#### Components
+A typical collaboration of the MVC components.
+The central component of MVC, the model, captures the behavior of the application in terms of its problem domain, independent of the user interface.
+
+* The model directly manages the data, logic, and rules of the application.
+* A view can be any output representation of information, such as a chart or a diagram. Multiple views of the same information are possible, such as a bar chart for management and a tabular view for accountants.
+* The third part, the controller, accepts input and converts it to commands for the model or view.
+
+#### Interactions
+
+In addition to dividing the application into three kinds of components, the model–view–controller design defines the interactions between them.
+
+* A model stores data that is retrieved according to commands from the controller and displayed in the view.
+* A view generates new output to the user based on changes in the model.
+* A controller can send commands to the model to update the model's state (e.g., editing a document). It can also send commands to its associated view to change the view's presentation of the model (e.g., scrolling through a document).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/500px-MVC-Process.svg.png)
