@@ -47,3 +47,24 @@ Trello is a web-based project management application originally made by Fog Cree
 Projects are represented by boards, which contain lists (corresponding to task lists). Lists contain cards (corresponding to tasks). Cards are supposed to progress from one list to the next (via drag-and-drop), for instance mirroring the flow of a feature from idea to implementation. Users can be assigned to cards. Users and boards can be grouped into organizations.
 
 Trello is used by the team as their scrum board, since it easily allows users to see what tasks need to be done, who needs to do them, and it allows users to easily move cards to another list, once their task is finished.
+
+# Coding styles
+
+
+
+
+
+# Code reviewing
+During the project if somebody was done whith his code, then it would be pushed to the master branch and be checked by another project member. If the check was succesfull and no errors or weird functions or names were found the submitted code will be merged.
+
+The conventions for the code reviewing were asfollow:
+* Only check that what is written by your own team.
+* Check for weird function- or variablenames.
+* Look for the overall structure used for the program for if this makes sense.
+
+The team assumes that all code imported from other projects or templates are already correct and don't need to be checked again, this is thus why the team only checks own written code from the project members.
+
+
+# Software patterns
+
+For the connection to the database their was chosen for a singleton. this because of their only needed to be one connection.
