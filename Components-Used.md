@@ -1,5 +1,3 @@
-[The following is a placeholder and can/will be improved eventually]
-
 In order to get the desired data, different components and sensors are needed. Below will be a list of the most important components used, together with a short description of what they do and how they work.
 
 ### BMP180,
@@ -49,18 +47,14 @@ The DHT11 can be used both for measuring temperature and for measuring humidity.
 
 <a href="url"><img src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="400" width="400" ></a>
 
-
 The RN2483 is the microchip used for LoRa communication. To connect the chip, the following pins need to be connected (RN2483/Arduino UNO): _Uart TX_ to pin 1 (TX), _Uart RX_ to pin 0 (RX), _Reset_ to pin 12 (or Reset?), _Vcc_ to 3.3V and _Gnd_ to GND.
 
 The team has chosen for using the [official](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/arduino-device-lib-master-OFFICIAL) library. This because it is newer, probably more supported and there are lots of online tutorials. There also was another library but we have chosen for not using this [community](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/RN2483-Arduino-Library-master-COMMUNITY) library.
 
-[Placeholder]
 
 
 ### ATSAMD21G18,
 
 <a href="url"><img src="http://www.jarzebski.pl/media/zoom/publish/2014/06/samd21g.png" height="400" width="600" ></a>
-
-[Placeholder I guess?]
 
 The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump team uses. The team has opted to use an Arduino Zero instad of an Uno, since it has an integrated USB, and because it has more serial connections. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
