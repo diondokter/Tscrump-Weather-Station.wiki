@@ -56,11 +56,11 @@ The C# code mostly follows the standard coding conventions except for the fact t
 
 
 # Code reviewing
-During the project if somebody was done whith his code, then it would be pushed to the master branch and be checked by another project member. If the check was succesfull and no errors or weird functions or names were found the submitted code will be merged.
+During the project if somebody was done with his code, then it would be pushed to the master branch and be checked by another project member. If the check was successful and no errors or weird functions or names were found the submitted code will be merged.
 
-The conventions for the code reviewing were asfollow:
+The conventions for the code reviewing were as follows:
 * Only check that what is written by your own team.
-* Check for weird function- or variablenames.
+* Check for weird function- or variable names.
 * Look for the overall structure used for the program for if this makes sense.
 * Look for correct use of the used coding style.
 
