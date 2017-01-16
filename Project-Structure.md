@@ -17,10 +17,12 @@ For storing the measured data, a SQL Database has been created on a linux server
 ### Java App
 The Java program runs on the server as well it is build on JDK8u112, This program ensures that all the data from the LoRa will be inserted in the database so that it is possible for the app and the site to access it.
 
-The thing network uses Mqtt (MQ Telemetry Transport) to broadcast lora data. To receive the data, the program is written using Paho, the MQTT library and the java programming language. The program uses MVC design pattern and consist of five classes:
- 
+The thing network uses Mqtt (MQ Telemetry Transport) to broadcast lora data. To receive the data, the program is written using Paho, the MQTT library and the java programming language.
+#### GUI
+The java app has a simple graphical user interface to interact with the the client. The GUI is written using java programing language and the javafx GUI framework and implemented using the Model–view–controller (MVC) design pattern.
+#### Program Structure 
 1. Main class: to start the GUI. 
-2. PahoMqttClient class: this class has all the methods needed to make connection with the TTN mqtt broker. It's also has the code needed to publish a topic or subscribe to a topic. PahoMqttClient has two constructors; The first constructor allows the user to connect to any MQTT broker. The second constructor is made specifically to connect to the Thing Network broker. 
+2. PahoMqttClient class: this class has all the methods needed to make connection with the TTN mqtt broker. It's also has the code needed to publish a topic or subscribe to a topic and has a weatherDAO function that allows the program to save the weather data on the database. PahoMqttClient has two constructors; The first constructor allows the user to connect to any MQTT broker. The second constructor is made specifically to connect to the Thing Network broker. 
 3. DBmanager class: This class allows the software to make connection with a MySQL database. 
 4. TscrumpDAO class: Is used to save the data received from TTN MQTT broker to the MySQL database. 
 5. Controller class: This class is used to make connection between the model and the view. 
