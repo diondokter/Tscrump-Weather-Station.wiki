@@ -1,7 +1,7 @@
 # Software Tool Chain
 
 
-### Visual Studio:
+### Visual Studio
 Microsoft Visual Studio is an integrated development environment (IDE) from Microsoft. It is used to develop computer programs for Microsoft Windows, as well as web sites, web applications and web services. Visual Studio uses Microsoft software development platforms such as Windows API, Windows Forms, Windows Presentation Foundation, Windows Store and Microsoft Silverlight. It can produce both native code and managed code.
 
 Visual Studio includes a code editor supporting IntelliSense (the code completion component) as well as code refactoring. The integrated debugger works both as a source-level debugger and a machine-level debugger. Other built-in tools include a forms designer for building GUI applications, web designer, class designer, and database schema designer. It accepts plug-ins that enhance the functionality at almost every level—including adding support for source-control systems (like Subversion) and adding new toolsets like editors and visual designers for domain-specific languages or toolsets for other aspects of the software development lifecycle (like the Team Foundation Server client: Team Explorer).
@@ -41,7 +41,7 @@ GitHub offers both plans for private repositories, and free repositories on the 
 During this project github was used to manage the code used in this project as well as making this Wiki.
 
 
-# Trello
+### Trello
 Trello is a web-based project management application originally made by Fog Creek Software in 2011. Trello has a variety of work and personal uses including real estate management, software project management, school bulletin boards, lesson planning, and law office case management.
  
 Projects are represented by boards, which contain lists (corresponding to task lists). Lists contain cards (corresponding to tasks). Cards are supposed to progress from one list to the next (via drag-and-drop), for instance mirroring the flow of a feature from idea to implementation. Users can be assigned to cards. Users and boards can be grouped into organizations.
