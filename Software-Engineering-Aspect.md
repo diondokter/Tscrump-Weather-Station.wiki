@@ -52,7 +52,7 @@ Trello is used by the team as their scrum board, since it easily allows users to
 
 The Java programmers in the project made use of the Google Java codestyle. For checking the coding style the java programmers installed the code style in Intellij.
 
-hier moeten nog de coding styles van c# komen en nog van de website
+The C# code mostly follows the standard coding conventions except for the fact that fields and local variables use PascalCasing. The C# programmer believes this is better because it prevents lazy variable names and is easier to type.
 
 
 # Code reviewing
