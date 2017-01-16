@@ -69,4 +69,4 @@ The team assumes that all code imported from other projects or templates are alr
 
 # Software patterns
 
-For the connection to the database their was chosen for a singleton. this because of their only needed to be one connection.
+For the connection to the database their was chosen for a singleton. this because of there only needed to be one connection.
