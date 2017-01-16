@@ -74,6 +74,8 @@ For the connection to the database their was chosen for a singleton. this becaus
 ### The singleton design pattern
 The singleton pattern is a software design pattern that restricts the instantiation of a class to one object. This is useful when exactly one object is needed to coordinate actions across the system. The concept is sometimes generalized to systems that operate more efficiently when only one object exists, or that restrict the instantiation to a certain number of objects. The term comes from the mathematical concept of a singleton.
 
+During this project the singleton was used to make one DBmanager object that connects to MySQL.
+
 ### Model–view–controller (MVC) 
 Model–view–controller (MVC) is a **software design pattern** for implementing user interfaces on computers. It divides a given software application into three interconnected parts, so as to separate internal representations of information from the ways that information is presented to or accepted from the user.
 
