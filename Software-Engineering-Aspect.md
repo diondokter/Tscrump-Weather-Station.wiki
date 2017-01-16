@@ -70,3 +70,7 @@ The team assumes that all code imported from other projects or templates are alr
 # Software patterns
 
 For the connection to the database their was chosen for a singleton. this because of there only needed to be one connection.
+
+Model–view–controller (MVC) is a **software design pattern** for implementing user interfaces on computers. It divides a given software application into three interconnected parts, so as to separate internal representations of information from the ways that information is presented to or accepted from the user.
+
+![](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller#/media/File:MVC-Process.svg)
