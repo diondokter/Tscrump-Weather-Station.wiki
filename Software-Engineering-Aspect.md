@@ -56,20 +56,23 @@ The C# code mostly follows the standard coding conventions except for the fact t
 
 
 # Code reviewing
-During the project if somebody was done with his code, then it would be pushed to the master branch and be checked by another project member. If the check was successful and no errors or weird functions or names were found the submitted code will be merged.
+During the project if somebody was done whith his code, then it would be pushed to the master branch and be checked by another project member. If the check was succesfull and no errors or weird functions or names were found the submitted code will be merged.
 
-The conventions for the code reviewing were as follows:
+The conventions for the code reviewing were asfollow:
 * Only check that what is written by your own team.
-* Check for weird function- or variable names.
+* Check for weird function- or variablenames.
 * Look for the overall structure used for the program for if this makes sense.
 * Look for correct use of the used coding style.
 
 The team assumes that all code imported from other projects or templates are already correct and don't need to be checked again, this is thus why the team only checks own written code from the project members.
 
 
-# Software patterns
+# Software Design Patterns
 
 For the connection to the database their was chosen for a singleton. this because of there only needed to be one connection.
+
+### The singleton design pattern
+The singleton pattern is a software design pattern that restricts the instantiation of a class to one object. This is useful when exactly one object is needed to coordinate actions across the system. The concept is sometimes generalized to systems that operate more efficiently when only one object exists, or that restrict the instantiation to a certain number of objects. The term comes from the mathematical concept of a singleton.
 
 ### Model–view–controller (MVC) 
 Model–view–controller (MVC) is a **software design pattern** for implementing user interfaces on computers. It divides a given software application into three interconnected parts, so as to separate internal representations of information from the ways that information is presented to or accepted from the user.
@@ -91,3 +94,5 @@ In addition to dividing the application into three kinds of components, the mode
 * A controller can send commands to the model to update the model's state (e.g., editing a document). It can also send commands to its associated view to change the view's presentation of the model (e.g., scrolling through a document).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/500px-MVC-Process.svg.png)
+
+During this project MVC design pattern was used to implement the java GUI.[click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app) for more information.
