@@ -41,7 +41,7 @@ GitHub offers both plans for private repositories, and free repositories on the 
 During this project github was used to manage the code used in this project as well as making this Wiki.
 
 
-## Trello
+# Trello
 Trello is a web-based project management application originally made by Fog Creek Software in 2011. Trello has a variety of work and personal uses including real estate management, software project management, school bulletin boards, lesson planning, and law office case management.
  
 Projects are represented by boards, which contain lists (corresponding to task lists). Lists contain cards (corresponding to tasks). Cards are supposed to progress from one list to the next (via drag-and-drop), for instance mirroring the flow of a feature from idea to implementation. Users can be assigned to cards. Users and boards can be grouped into organizations.
@@ -50,8 +50,9 @@ Trello is used by the team as their scrum board, since it easily allows users to
 
 # Coding styles
 
+The Java programmers in the project made use of the Google Java codestyle. For checking the coding style the java programmers installed the code style in Intellij.
 
-
+hier moeten nog de coding styles van c# komen en nog van de website
 
 
 # Code reviewing
@@ -61,6 +62,7 @@ The conventions for the code reviewing were asfollow:
 * Only check that what is written by your own team.
 * Check for weird function- or variablenames.
 * Look for the overall structure used for the program for if this makes sense.
+* Look for correct use of the used coding style.
 
 The team assumes that all code imported from other projects or templates are already correct and don't need to be checked again, this is thus why the team only checks own written code from the project members.
 
