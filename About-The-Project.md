@@ -8,7 +8,7 @@ The task is to create a weather station which is at least capable of:
 
 Because our team was enthiousastic about this project and had already gained much progress in the first week of the project. The team decided to add some extra tasks:
 * Measuring how much rain has fallen
-* Measuring the wind speed (probaly)
+* Measuring the wind speed (probably)
 * Sending the data over LoRa
 * Making two GUI's (app and website)
 * Making a custom PCB
