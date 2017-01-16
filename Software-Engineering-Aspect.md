@@ -95,4 +95,4 @@ In addition to dividing the application into three kinds of components, the mode
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/500px-MVC-Process.svg.png)
 
-During this project MVC design pattern was used to implement the java GUI. [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app) for more information.
+During this project MVC design pattern was used to implement the java GUI. [Click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app) for more information.
