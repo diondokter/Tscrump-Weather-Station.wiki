@@ -37,6 +37,7 @@ setup will then be placed inside a watertight food container, with holes drilled
 for water to get out, and one hole in the lid above the double bucket, in which a funnel is
 placed. Screws will be used as legs to raise the container from the ground, and two
 calibration screws are placed beneath the buckets.
+
 The funnel used is a generic funnel from the Gamma with a 18 cm diameter at the top. This
 equals a surface of 254,5 cm². When 1 mm of rain falls, this will equal 25,45 mL. For
 calibration, we will have to check by experimentation how much water equals how many
