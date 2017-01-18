@@ -1,5 +1,5 @@
 ## Rainmeter
-# The choices
+# Choices
 We choose a tipping bucket type rainmeter. We primarily chose this type, because this is the
 type that has the most available information. There are other types, but these are simply less
 popular. Most rainmeters, both professional and made by hobbyists, are based on the
@@ -7,7 +7,7 @@ tipping bucket model. It also seems to be one of the easier types to make, keepi
 constraints in mind. We will be building our own rainmeter, as it has proven to be remarkably
 difficult to buy one, and the few models that are for sale tend to cost several hundreds of
 euros.
-#The mechanics
+#Mechanics
 [[https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tipping-bucket-rain-gauge.gif]]
 
 Rainwater enters a funnel, which moves it to a “double bucket”. When one bucket becomes
@@ -18,7 +18,7 @@ be used to determine the maximum amount of water that can be in the bucket, and
 influences when the bucket actually tips over, influencing its sensitivity.
 
 Model and measurements of the double bucket aren’t calculated, but are a kind of wet-finger
-model roughly based on two other projects[2](http://www.allaboutcircuits.com/projects/build-a-wireless-tipping-bucket-rain-gauge-part-1assembling-the -base/ http://www.edcheung.com/automa/rain.htm). It should work well enough like this. We’re not
+model roughly based on two [other](http://www.allaboutcircuits.com/projects/build-a-wireless-tipping-bucket-rain-gauge-part-1assembling-the -base/) [projects](http://www.edcheung.com/automa/rain.htm). It should work well enough like this. We’re not
 mechanical engineers, and don’t know all the necessary formulas for calculating an exact
 behaviour, so we had to make do with rough estimates based on other people’s work.
 
@@ -79,7 +79,7 @@ We’re also mixing water and electronics. While most of the electronics are fai
 are kept in a separate container inside the primary one, it’s difficult to engineer a waterproof
 electric system.
 
-#The electronics
+#Electronics
 Bucket tips will be registered by a reed switch, which closes when a magnet (attached to the
 top of the bucket) passes in front of it. This will create a closed circuit, which the Arduino can
 detect as a signal. The chosen switch is a RI-03A, a fairly generic reed switch.
@@ -96,9 +96,7 @@ An SR latch was considered, which could function as a memory in case the Arduino
 check in time if the reed switch is closed, but it was decided that this would make the circuit
 much more complicated, while being merely an insurance against a fringe case.
 
-#The code
-
-The code
+#Code
 The Arduino needs to detect if the magnet passes in front of the reed switch. This is the case as long as the switch is closed. It does need to remember if the switch was previously closed as well, as a single pulse shouldn’t be counted as multiple pulses every time the code inside the Arduino loop is executed. This results in [this Arduino code](https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tippingbucket.ino), based on code from the Arduino website ([StateChangeDetection tutorial](https://www.arduino.cc/en/Tutorial/StateChangeDetection)).
 
 It should be noted that this code has no reset function yet. It just keeps counting into infinity. Eventually an integer overflow will occur. To prevent this, the tipCounter variable should be set back to 0 every now and then. The best thing would be to do it every time information is sent to the server database. This way, we will end up sending the amount of rain that has fallen since the last update. We will send the value of tipCounter to the server, which will have to multiply it with the amount of rain (expressed in mm) that one bucket tip equals to (currently assumed to be 0,27 mm). This allows for easy adjustment of this value without having to reprogram the microcontroller of the weather station, in case its precision is found lacking or in case the device has been recalibrated.
