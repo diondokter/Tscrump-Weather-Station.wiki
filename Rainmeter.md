@@ -69,7 +69,9 @@ known for is that there is always a bit of water left over in the bucket when th
 a result, the amount of rain that’s measured can be inaccurate, both because the water
 that’s left in the bucket after the rain shower isn’t measured, and because water from the
 previous rain shower is added. This problem can become less significant by making the
-resolution higher, which can be done by using a bigger funnel. In our case, the resolution is
+resolution higher, which can be done by using a bigger funnel.
+
+In our case, the resolution is
 0,27 mm per tip, which also means that at the most, a measurement may be off by 0,27 mm.
 The system is also heavily dependent on calibration. Through more accurate engineering,
 the system may be more predictable out of the box, but it may still require calibration for
