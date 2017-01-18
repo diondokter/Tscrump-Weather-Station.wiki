@@ -22,7 +22,7 @@ model roughly based on two [other](http://www.allaboutcircuits.com/projects/buil
 mechanical engineers, and don’t know all the necessary formulas for calculating an exact
 behaviour, so we had to make do with rough estimates based on other people’s work.
 
-![](https://i.imgur.com/cVlEG6M.png)
+[[https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tippingbucketdesign.png]]
 
 The material we’ll be using is 3mm thick polycarbonate. We will build a double bucket that
 has a length of 84mm and has a width of 31mm. There will be a 9mm thick separator in the
