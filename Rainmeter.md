@@ -18,8 +18,7 @@ be used to determine the maximum amount of water that can be in the bucket, and
 influences when the bucket actually tips over, influencing its sensitivity.
 
 Model and measurements of the double bucket aren’t calculated, but are a kind of wet-finger
-model roughly based on two [other](http://www.allaboutcircuits.com/projects/build-a-wireless-tipping-bucket-rain-gauge-part-1assembling-the -base/) [projects](http://www.edcheung.com/automa/rain.htm). It should work well enough like this. We’re not
-mechanical engineers, and don’t know all the necessary formulas for calculating an exact
+model roughly based on two [other](http://www.allaboutcircuits.com/projects/build-a-wireless-tipping-bucket-rain-gauge-part-1assembling-the -base/) [projects](http://www.edcheung.com/automa/rain.htm). It should work well enough like this. We’re not mechanical engineers, and don’t know all the necessary formulas for calculating an exact
 behaviour, so we had to make do with rough estimates based on other people’s work.
 
 [[https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tippingbucketdesign.png]]
@@ -63,6 +62,7 @@ water into the system in 2 minutes, the system seemed to still work within this 
 precision. This would equal 250 mL, or close to 10 mm, per minute. This equals a fairly
 heavy cloudburst. It may be possible for the system to count even more rainfall before it
 becomes less precise or accurate, but the upper limits were not tested.
+
 There are also some limitations and issues that are associated with tipping bucket rain
 meters, irrespective of the details of the design. One issue that tipping bucket systems are
 known for is that there is always a bit of water left over in the bucket when the rain stops. As
