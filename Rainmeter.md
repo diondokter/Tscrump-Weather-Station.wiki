@@ -8,7 +8,7 @@ constraints in mind. We will be building our own rainmeter, as it has proven to 
 difficult to buy one, and the few models that are for sale tend to cost several hundreds of
 euros.
 #The mechanics
-![](https://www.weathershack.com/images/tipping-bucket-rain-gauge.gif)
+[[https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tipping-bucket-rain-gauge.gif]]
 
 Rainwater enters a funnel, which moves it to a “double bucket”. When one bucket becomes
 too heavy with rain water, it tips to the other side. This causes a magnet to move past a reed
@@ -95,3 +95,10 @@ whether the switch is open or closed.
 An SR latch was considered, which could function as a memory in case the Arduino doesn’t
 check in time if the reed switch is closed, but it was decided that this would make the circuit
 much more complicated, while being merely an insurance against a fringe case.
+
+#The code
+
+The code
+The Arduino needs to detect if the magnet passes in front of the reed switch. This is the case as long as the switch is closed. It does need to remember if the switch was previously closed as well, as a single pulse shouldn’t be counted as multiple pulses every time the code inside the Arduino loop is executed. This results in [this Arduino code](https://github.com/diondokter/Tscrump-Weather-Station/blob/master/Arduino/tippingbucket/tippingbucket.ino), based on code from the Arduino website ([StateChangeDetection tutorial](https://www.arduino.cc/en/Tutorial/StateChangeDetection)).
+
+It should be noted that this code has no reset function yet. It just keeps counting into infinity. Eventually an integer overflow will occur. To prevent this, the tipCounter variable should be set back to 0 every now and then. The best thing would be to do it every time information is sent to the server database. This way, we will end up sending the amount of rain that has fallen since the last update. We will send the value of tipCounter to the server, which will have to multiply it with the amount of rain (expressed in mm) that one bucket tip equals to (currently assumed to be 0,27 mm). This allows for easy adjustment of this value without having to reprogram the microcontroller of the weather station, in case its precision is found lacking or in case the device has been recalibrated.
