@@ -49,7 +49,7 @@ The DHT11 can be used both for measuring temperature and for measuring humidity.
 
 The RN2483 is the microchip used for LoRa communication. To connect the chip, the following pins need to be connected (RN2483/Arduino UNO): _Uart TX_ to pin 1 (TX), _Uart RX_ to pin 0 (RX), _Reset_ to pin 12 (or Reset?), _Vcc_ to 3.3V and _Gnd_ to GND.
 
-The team has chosen for using the [official](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/arduino-device-lib-master-OFFICIAL) library. This because it is newer, probably more supported and there are lots of online tutorials. There also was another library but we have chosen for not using this [community](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/RN2483-Arduino-Library-master-COMMUNITY) library.
+The team had chosen for using the [official](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/arduino-device-lib-master-OFFICIAL) library. This because it is newer, probably more supported and there are lots of online tutorials. There also was another library but we have chosen for not using this [community](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/RN2483-Arduino-Library-master-COMMUNITY) library. But after some coding it became clear that the official library was poorly written and wouldn't connect to the LoRa network. Emre had then chosen to use the LoRa commands itself, this worked immediatly.
 
 
 
