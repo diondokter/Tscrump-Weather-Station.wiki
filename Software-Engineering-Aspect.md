@@ -40,6 +40,18 @@ GitHub offers both plans for private repositories, and free repositories on the 
 
 During this project github was used to manage the code used in this project as well as making this Wiki.
 
+## Build Automation Tool
+
+### Apache Maven
+Maven is a build automation tool used primarily for Java projects.
+Maven addresses two aspects of building software: first, it describes how software is built, and second, it describes its dependencies. Contrary to preceding tools like Apache Ant, it uses conventions for the build procedure, and only exceptions need to be written down. An XML file describes the software project being built, its dependencies on other external modules and components, the build order, directories, and required plug-ins. It comes with pre-defined targets for performing certain well-defined tasks such as compilation of code and its packaging.
+
+Maven dynamically downloads Java libraries and Maven plug-ins from one or more repositories such as the Maven 2 Central Repository, and stores them in a local cache. This local cache of downloaded artifacts can also be updated with artifacts created by local projects. Public repositories can also be updated.
+
+During this project Maven was used to download and build the PahoMQTT library and MySQL-connecter library voor java.
+
+
+
 
 ### Trello
 Trello is a web-based project management application originally made by Fog Creek Software in 2011. Trello has a variety of work and personal uses including real estate management, software project management, school bulletin boards, lesson planning, and law office case management.
