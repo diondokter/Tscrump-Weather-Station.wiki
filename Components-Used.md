@@ -57,4 +57,14 @@ The team had chosen for using the [official](https://github.com/diondokter/Tscru
 
 <a href="url"><img src="http://www.jarzebski.pl/media/zoom/publish/2014/06/samd21g.png" height="400" width="600" ></a>
 
-The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump team uses. The team has opted to use an Arduino Zero instad of an Uno, since it has an integrated USB, and because it has more serial connections. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
+The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump PCB is based on . The reason for choosing this design instead of for example the Arduino Uno was because the ATSAMD21G18 has multiple UART lines and has USB integrated in the chip itself where as the Uno needs a separate chip for this functionality. For more detailed information, see the [datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf).
+
+### PCB
+
+The PCB has the following functions:
+* Power delivery
+* Battery charging
+* USB debugging/programming
+* Connectivity between different parts
+
+The ATSAMD21G18 is connected to the RN2483 chip with the standard Serial port. The debugging information goes over the SerialUSB port. This last port is also used for programming. The light sensor is a simple analog sensor which uses port A0. The DHT11 has a proprietary protocol that uses just 1 arbitrary digital pin and this is connected on pin 4. 
