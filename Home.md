@@ -29,7 +29,6 @@ To get to the site, go to [Tscrump.tk](http://tscrump.tk/). In order to get more
 <br>
 <br>
 <br>
-<br>
 
 <img align="left" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/App/WhatsApp%20Image%202017-02-02%20at%2012.11.14.jpeg" height="200" width="200">
 **App**
