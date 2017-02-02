@@ -2,4 +2,24 @@
 
 ## **Welcome to the Tscrump Weather Station Wiki!**
 
+The 'Scrump Weather Station' project is a combined effort of seven Saxion students in order to create a weather station, which is the task given by the school as this year's first project. Below, a short overview will be given of the different elements the team has created for this project:  
+<img align="right" src="https://camo.githubusercontent.com/a4e3d768b5d6054bc2d5a821c17420fa9f839ccf/68747470733a2f2f646c6e6d6839697036763275632e636c6f756466726f6e742e6e65742f696d616765732f70726f64756374732f312f312f382f322f342f31313832342d30312e6a7067" height="300" width="300">
+<br>	
+**Sensors**
+
+In order to get weather data, different sensors were used to get measurements of the temperature, the air pressure and of the humidity in the area. The acquired measurements were processed in an Arduino program and sent to the database (you can read more about this later). 
+
+To read more about the used sensors and other hardware used, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used).    
+<br>
+<br>
+<br>
+
+<img align="left" src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="300" width="300">    
+<br>
+**LoRa**
+
+In order to send the data from the Arduino program to the database, a LoRa connection was established. LoRa (or rather, LoRaWAN) is a long range, low power radio frequency protocol, which allows things to connect to the internet without 3G or WiFi. So no WiFi codes or mobile subscriptions are required to make it work! In order to make the connection, the team had to make use of a special [microchip](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used#rn2483) (RN2483), and write programs both in [Arduino code](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#lora) (to send the data), and in [Java](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app) (to receive the data and store it in the database).
+
+
+
 ![Project Structure](http://i.imgur.com/ATDDABM.png)
