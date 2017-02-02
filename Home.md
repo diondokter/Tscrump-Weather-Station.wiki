@@ -36,7 +36,6 @@ Other than a website, the team also decided to create an app. Just like the webs
 <br>
 <br>
 <br>
-<br>
 
 
 <img align="right" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/Arduino/tippingbucket/WhatsApp%20Image%202017-02-02%20at%2013.17.48.jpeg" height="200" width="200">
