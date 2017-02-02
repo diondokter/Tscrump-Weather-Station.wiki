@@ -44,5 +44,7 @@ Other than a website, the team also decided to create an app. Just like the webs
 
 The team asked themselves if it was possible to measure the amount of rain that had fallen in a certain area. They came up with the idea to create a rainmeter. This rainmeter contains two reservoirs on a scale which slowly fill with water. Once a reservoir is filled, the scale tips, the reservoir is emptied and a signal is sent to the Arduino. For more information, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Rainmeter). 
 <br>
+<br>
+<br>
 
 ![Project Structure](http://i.imgur.com/ATDDABM.png)
