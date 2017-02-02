@@ -12,7 +12,6 @@ In order to get weather data, different sensors were used to get measurements of
 To read more about the used sensors and other hardware used, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used).    
 <br>
 <br>
-<br>
 
 <img align="left" src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="300" width="300">    
 <br>
@@ -25,7 +24,9 @@ In order to send the data from the Arduino program to the database, a LoRa conne
 <br>
 <img align="right" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/Website/Tscrump%20site%20picture.PNG" height="190" width="290">    **Website**
 
-In order to make the data easily accessible to everyone, a site was set up which displays the measured data in graphs. Other than the measured weather data, the site contains information about the project and a link to this wiki. To get to the site, go to [Tscrump.tk](http://tscrump.tk/). In order to get more information about the site, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#website)
+In order to make the data easily accessible to everyone, a site was set up which displays the measured data in graphs. Other than the measured weather data, the site contains information about the project and a link to this wiki. 
+
+To get to the site, go to [Tscrump.tk](http://tscrump.tk/). In order to get more information about the site, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#website)
 <br>
 
 ![Project Structure](http://i.imgur.com/ATDDABM.png)
