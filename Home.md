@@ -11,10 +11,9 @@ In order to get weather data, different sensors were used to get measurements of
 
 To read more about the used sensors and other hardware used, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used).    
 <br>
-<br>**LoRa**
-
-<img align="left" src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="300" width="300">    
 <br>
+
+<img align="left" src="http://www.microchip.com/_images/ics/medium-RN2483-MODULE-47.png" height="300" width="300"> **LoRa**   
 
 In order to send the data from the Arduino program to the database, a LoRa connection was established. LoRa (or rather, LoRaWAN) is a long range, low power radio frequency protocol, which allows things to connect to the internet without 3G or WiFi. So no WiFi codes or mobile subscriptions are required to make it work! In order to make the connection, the team had to make use of a special [microchip](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Components-Used#rn2483) (RN2483), and write programs both in [Arduino code](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#lora) (to send data), and in [Java](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#java-app) (to receive data and store it in the database).
 <br>
