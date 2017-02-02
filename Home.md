@@ -46,5 +46,16 @@ The team asked themselves if it was possible to measure the amount of rain that 
 <br>
 <br>
 <br>
-
+<br>
+<br>
+<br>
+**Database**
+<img align="left" src="http://i.imgur.com/3yl56f0.png" height="200" width="200">
+And finally, the center of the entire project: the database in which the measurements are stored. It resides on a linux server which keeps it online at all times. The database is a simple SQL table which stores all the different values and adds a timestamp which is given by the LoRa service. This makes it so that the database knows at what time which measurements are made. To read more, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#sql-database).
+<br>
+<br>
+<br>
+<br>
+<br>
 ![Project Structure](http://i.imgur.com/ATDDABM.png)
+
