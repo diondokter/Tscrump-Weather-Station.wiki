@@ -25,7 +25,7 @@ For programming the sensor, the team has made use of [this library](https://gith
 * startPressure()    (for starting the measurement)
 * getPressure()      (for reading the measured value, in hPa)
 
-
+The team has chosen to use this sensor since it was mentioned at the beginning of the project, and it was assumed that it (the sensor) was a recommended choice.
 
 ### DHT11,
 
@@ -41,7 +41,7 @@ The DHT11 can be used both for measuring temperature and for measuring humidity.
 * pin.computeHeatIndex(f, h) (computes the float heat index in Fahrenheit (with f = temperature in F, and h = humidity))
 * pin.computeHeatIndex(t, h, false) (computes the float heat index in Celcius (with t = temperature in C, and h = humidity))
 
-
+The team has chosen to use this sensor since it was mentioned at the beginning of the project, and it was assumed that it (the sensor) was a recommended choice.
 
 ### RN2483,
 
@@ -51,7 +51,7 @@ The RN2483 is the microchip used for LoRa communication. To connect the chip, th
 
 The team had chosen for using the [official](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/arduino-device-lib-master-OFFICIAL) library. This because it is newer, probably more supported and there are lots of online tutorials. There also was another library but we have chosen for not using this [community](https://github.com/diondokter/Tscrump-Weather-Station/tree/arduino-code/Arduino/libraries/RN2483-Arduino-Library-master-COMMUNITY) library. But after some coding it became clear that the official library was poorly written and wouldn't connect to the LoRa network. Emre had then chosen to use the LoRa commands itself, this worked immediatly.
 
-
+The team has chosen for this chip since this one was in the slides for the LoRa, and seeing as no member had worked with LoRa before, the team chose to play it safe and make use of the amount of information already given to them (including which chip to use).
 
 ### ATSAMD21G18,
 
