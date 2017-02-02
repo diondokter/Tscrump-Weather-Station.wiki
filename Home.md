@@ -47,7 +47,6 @@ The team asked themselves if it was possible to measure the amount of rain that 
 <br>
 <br>
 <br>
-<br>
 <img align="left" src="http://i.imgur.com/3yl56f0.png" height="200" width="200">
 **Database**
 
