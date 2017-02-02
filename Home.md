@@ -38,9 +38,9 @@ Other than a website, the team also decided to create an app. Just like the webs
 <br>
 <br>
 
-**Rainmeter**
 
-[Picture]
+<img align="right" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/Arduino/tippingbucket/WhatsApp%20Image%202017-02-02%20at%2013.17.48.jpeg" height="200" width="200">
+**Rainmeter**
 
 The team asked themselves if it was possible to measure the amount of rain that had fallen in a certain area. They came up with the idea to create a rainmeter. This rainmeter contains two reservoirs on a scale which slowly fill with water. Once a reservoir is filled, the scale tips, the reservoir is emptied and a signal is sent to the Arduino. For more information, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Rainmeter). 
 <br>
