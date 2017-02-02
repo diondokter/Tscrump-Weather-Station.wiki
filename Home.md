@@ -18,18 +18,27 @@ In order to send the data from the Arduino program to the database, a LoRa conne
 <br>
 <br>
 <br>
+<br>
 <br>**Website**
 
 <img align="right" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/Website/Tscrump%20site%20picture.PNG" height="190" width="290">    
 
 In order to make the data easily accessible to everyone, a site was set up which displays the measured data in graphs. Other than the measured weather data, the site contains information about the project and a link to this wiki. 
 To get to the site, go to [Tscrump.tk](http://tscrump.tk/). In order to get more information about the site, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#website).
+<br>
+<br>
+<br>
+<br>
+<br>
 
+<img align="left" src="https://raw.githubusercontent.com/diondokter/Tscrump-Weather-Station/UltraZethos-patch-1/App/WhatsApp%20Image%202017-02-02%20at%2012.11.14.jpeg" height="200" width="200">
 **App**
 
-[Picture]
 
 Other than a website, the team also decided to create an app. Just like the website, the app shows the user the measured weather data, but with a few extra's: the app allows the user to see multiple types of data at once, and filter out the types of data they do not want to see. To read more about how the app was created, [click here](https://github.com/diondokter/Tscrump-Weather-Station/wiki/Project-Structure#xamarin-app).
+<br>
+<br>
+<br>
 <br>
 <br>
 
