@@ -61,6 +61,8 @@ The ATSAMD21G18 is the chip in the Arduino Zero, the arduino board the Tscrump P
 
 ### PCB
 
+#### Overview
+
 The PCB has the following functions:
 * Power delivery
 * Battery charging
@@ -68,3 +70,15 @@ The PCB has the following functions:
 * Connectivity between different parts
 
 The ATSAMD21G18 is connected to the RN2483 chip with the standard Serial port. The debugging information goes over the SerialUSB port. This last port is also used for programming. The light sensor is a simple analog sensor which uses port A0. The DHT11 has a proprietary protocol that uses just 1 arbitrary digital pin and this is connected on pin 4. 
+
+#### Schematic
+
+#### PCB overview
+
+#### Design flaws
+
+The current design has a few issues that were found after production. 
+
+1. The RN2483 module for instance does not document anywhere that it does not boot properly if the UART lines are not initialized. The microcontroller takes longer to boot so in effect the module does not work properly after powering the board normally. It needs a manual reset as a workaround, which involves shorting the reset pin with ground. The fix for this is to wire the reset pin with a digital pin on the microcontroller.
+
+2. The diode(D2 on the schematic) in front of the 3.3V voltage regulator caused the regulator to fail somehow. Upon removing the diode and just shorting the pads on the PCB the issue went away. Further investigation is needed to determine the cause.
